@@ -5,3 +5,13 @@
 !icon-192.png
 !icon-512.png
 *.json
+
+# 안드로이드 앱: 서명 키와 비밀번호는 절대 올리지 않는다. APK는 시험이 끝나면 release/ 에만 둔다
+*.jks
+*.keystore
+*.pass
+*.apk
+*.idsig
+android/out/
+android/sdk/
+!release/version.json
