@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob: 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self' data: https://cdn.jsdelivr.net; img-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#2370cd">
+<title>캡처 자산장</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><b class="brand">캡처 자산장</b><div class="group" id="who"></div></header>
+<main id="main"><p class="empty">여는 중…</p></main>
+<dialog id="dialog"></dialog>
+<div id="tip" hidden></div>
+<div id="toast" role="status" hidden></div>
+<div id="drop" hidden>여기에 캡처를 놓으세요</div>
+<noscript>자바스크립트를 켜야 쓸 수 있습니다.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# 실제 캡처와 백업이 올라가지 않게 한다
+*.jpg
+*.jpeg
+*.png
+!icon-192.png
+!icon-512.png
+*.json
