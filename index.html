@@ -13,12 +13,15 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top"><b class="brand">캡처 자산장</b><div class="group" id="who"></div></header>
+<header class="top"><b id="brand">캡처 자산장</b>
+  <nav class="switch" id="nav" aria-label="화면 전환" hidden><button data-go="ledger">가계부</button><button data-go="planner">자산 플래너</button></nav>
+  <div class="group" id="who"></div></header>
+<div id="notice"></div>
 <main id="main"><p class="empty">여는 중…</p></main>
 <dialog id="dialog"></dialog>
 <div id="tip" hidden></div>
 <div id="toast" role="status" hidden></div>
-<div id="drop" hidden>여기에 캡처를 놓으세요</div>
+<div id="drop" hidden>여기에 캡처나 거래내역 파일을 놓으세요</div>
 <noscript>자바스크립트를 켜야 쓸 수 있습니다.</noscript>
 <script type="module" src="app.js"></script>
 </body>

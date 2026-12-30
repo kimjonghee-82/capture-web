@@ -1,6 +1,6 @@
 // 홈 화면에 추가했을 때 인터넷 없이도 열리게 한다. 사용자 자료나 캡처는 여기에 저장하지 않는다.
-const SHELL = "capture-shell-v1", ENGINE = "capture-engine-v1";
-const FILES = ["./", "app.js", "ocr.js", "parse.js", "store.js", "style.css", "manifest.webmanifest", "icon-192.png"];
+const SHELL = "capture-shell-v2", ENGINE = "capture-engine-v1";
+const FILES = ["./", "app.js", "charts.js", "importer.js", "model.js", "views.js", "ocr.js", "parse.js", "store.js", "style.css", "manifest.webmanifest", "icon-192.png"];
 
 self.addEventListener("install", e => e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(caches.keys()
