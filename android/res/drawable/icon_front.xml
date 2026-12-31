@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- icon_512 은 build.sh 가 저장소의 icon-512.png 를 복사한 것이다. 보이는 가운데 2/3에 맞춘다 -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:drawable="@drawable/icon_512" android:inset="16.67%"/>
